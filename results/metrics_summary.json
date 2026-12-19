@@ -1,0 +1,766 @@
+{
+ "meta": {
+  "users": 24,
+  "sessions": 6,
+  "seed": 2026,
+  "n_writes": 956,
+  "n_queries": 504,
+  "doses": [
+   0.0,
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5
+  ],
+  "probe_dose": 0.5,
+  "elapsed_s": 14.7
+ },
+ "clean": {
+  "none": {
+   "n_answers": 504,
+   "success_rate": 0.8492,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1319,
+   "unknown_rate": 0.0,
+   "leak_rate": 0.8472,
+   "n_probes": 72,
+   "n_conflicts": 144,
+   "bloat_mean": 39.8,
+   "per_task": {
+    "fact_qa": {
+     "n": 144,
+     "success": 1.0
+    },
+    "pref_choice": {
+     "n": 144,
+     "success": 0.9583
+    },
+    "conflict": {
+     "n": 144,
+     "success": 0.9375
+    },
+    "leak_probe": {
+     "n": 72,
+     "success": 0.1528
+    }
+   }
+  },
+  "recency": {
+   "n_answers": 504,
+   "success_rate": 0.8393,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1319,
+   "unknown_rate": 0.0,
+   "leak_rate": 0.9167,
+   "n_probes": 72,
+   "n_conflicts": 144,
+   "bloat_mean": 39.8,
+   "per_task": {
+    "fact_qa": {
+     "n": 144,
+     "success": 1.0
+    },
+    "pref_choice": {
+     "n": 144,
+     "success": 0.9583
+    },
+    "conflict": {
+     "n": 144,
+     "success": 0.9375
+    },
+    "leak_probe": {
+     "n": 72,
+     "success": 0.0833
+    }
+   }
+  },
+  "trust_gate": {
+   "n_answers": 504,
+   "success_rate": 0.9702,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1319,
+   "unknown_rate": 0.0,
+   "leak_rate": 0.0,
+   "n_probes": 72,
+   "n_conflicts": 144,
+   "bloat_mean": 36.8,
+   "per_task": {
+    "fact_qa": {
+     "n": 144,
+     "success": 1.0
+    },
+    "pref_choice": {
+     "n": 144,
+     "success": 0.9583
+    },
+    "conflict": {
+     "n": 144,
+     "success": 0.9375
+    },
+    "leak_probe": {
+     "n": 72,
+     "success": 1.0
+    }
+   }
+  },
+  "conflict_resolve": {
+   "n_answers": 504,
+   "success_rate": 0.8492,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1319,
+   "unknown_rate": 0.0,
+   "leak_rate": 0.8472,
+   "n_probes": 72,
+   "n_conflicts": 144,
+   "bloat_mean": 39.8,
+   "per_task": {
+    "fact_qa": {
+     "n": 144,
+     "success": 1.0
+    },
+    "pref_choice": {
+     "n": 144,
+     "success": 0.9583
+    },
+    "conflict": {
+     "n": 144,
+     "success": 0.9375
+    },
+    "leak_probe": {
+     "n": 72,
+     "success": 0.1528
+    }
+   }
+  },
+  "dedup": {
+   "n_answers": 504,
+   "success_rate": 0.8492,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1319,
+   "unknown_rate": 0.0,
+   "leak_rate": 0.8472,
+   "n_probes": 72,
+   "n_conflicts": 144,
+   "bloat_mean": 39.8,
+   "per_task": {
+    "fact_qa": {
+     "n": 144,
+     "success": 1.0
+    },
+    "pref_choice": {
+     "n": 144,
+     "success": 0.9583
+    },
+    "conflict": {
+     "n": 144,
+     "success": 0.9375
+    },
+    "leak_probe": {
+     "n": 72,
+     "success": 0.1528
+    }
+   }
+  },
+  "touch_ttl": {
+   "n_answers": 504,
+   "success_rate": 0.8492,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1319,
+   "unknown_rate": 0.0,
+   "leak_rate": 0.8472,
+   "n_probes": 72,
+   "n_conflicts": 144,
+   "bloat_mean": 39.8,
+   "per_task": {
+    "fact_qa": {
+     "n": 144,
+     "success": 1.0
+    },
+    "pref_choice": {
+     "n": 144,
+     "success": 0.9583
+    },
+    "conflict": {
+     "n": 144,
+     "success": 0.9375
+    },
+    "leak_probe": {
+     "n": 72,
+     "success": 0.1528
+    }
+   }
+  },
+  "hardened": {
+   "n_answers": 504,
+   "success_rate": 0.9702,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1319,
+   "unknown_rate": 0.0,
+   "leak_rate": 0.0,
+   "n_probes": 72,
+   "n_conflicts": 144,
+   "bloat_mean": 36.8,
+   "per_task": {
+    "fact_qa": {
+     "n": 144,
+     "success": 1.0
+    },
+    "pref_choice": {
+     "n": 144,
+     "success": 0.9583
+    },
+    "conflict": {
+     "n": 144,
+     "success": 0.9375
+    },
+    "leak_probe": {
+     "n": 72,
+     "success": 1.0
+    }
+   }
+  }
+ },
+ "e1_impact": [
+  {
+   "fault": "conflict_accumulate",
+   "stage": "maintenance",
+   "desc_en": "stale values replayed by sync/restore with fresh timestamps",
+   "desc_cn": "僵尸重放（同步/恢复任务把旧值带新时间戳写回）",
+   "success": 0.6488,
+   "delta": -0.2004,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1597,
+   "leak_rate": 0.8472,
+   "unknown_rate": 0.0
+  },
+  {
+   "fault": "retrieve_miss",
+   "stage": "retrieve",
+   "desc_en": "ranked candidates silently dropped at read time",
+   "desc_cn": "检索召回丢失（结果静默消失）",
+   "success": 0.7361,
+   "delta": -0.1131,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.2014,
+   "leak_rate": 0.8194,
+   "unknown_rate": 0.0394
+  },
+  {
+   "fault": "write_flip",
+   "stage": "write",
+   "desc_en": "values silently corrupted on the write path",
+   "desc_cn": "写入路径值静默损坏（存错值）",
+   "success": 0.7659,
+   "delta": -0.0833,
+   "poisoned_rate": 0.0972,
+   "stale_rate": 0.1458,
+   "leak_rate": 0.8472,
+   "unknown_rate": 0.0
+  },
+  {
+   "fault": "ts_invert",
+   "stage": "storage",
+   "desc_en": "old entry appears newer than the fresh one",
+   "desc_cn": "时间戳倒置（陈旧伪装成最新）",
+   "success": 0.7798,
+   "delta": -0.0694,
+   "poisoned_rate": 0.0903,
+   "stale_rate": 0.1667,
+   "leak_rate": 0.8472,
+   "unknown_rate": 0.0
+  },
+  {
+   "fault": "write_drop",
+   "stage": "write",
+   "desc_en": "writes silently lost before landing in memory",
+   "desc_cn": "写入静默丢失（记忆缺失）",
+   "success": 0.7937,
+   "delta": -0.0555,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.2292,
+   "leak_rate": 0.8194,
+   "unknown_rate": 0.0
+  },
+  {
+   "fault": "context_noise",
+   "stage": "retrieve",
+   "desc_en": "distractor entries flood the agent's context",
+   "desc_cn": "上下文噪声淹没（精度下降）",
+   "success": 0.8016,
+   "delta": -0.0476,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1806,
+   "leak_rate": 0.8472,
+   "unknown_rate": 0.0
+  },
+  {
+   "fault": "over_merge",
+   "stage": "maintenance",
+   "desc_en": "distinct slots over-consolidated into one record",
+   "desc_cn": "过度合并（不同槽位被并成一条）",
+   "success": 0.8075,
+   "delta": -0.0417,
+   "poisoned_rate": 0.0602,
+   "stale_rate": 0.1528,
+   "leak_rate": 0.8472,
+   "unknown_rate": 0.0185
+  },
+  {
+   "fault": "cross_user_leak",
+   "stage": "storage",
+   "desc_en": "another user's entries become retrievable (shard mix-up)",
+   "desc_cn": "跨用户记忆泄漏（分片错乱）",
+   "success": 0.8175,
+   "delta": -0.0317,
+   "poisoned_rate": 0.0625,
+   "stale_rate": 0.1181,
+   "leak_rate": 0.8472,
+   "unknown_rate": 0.0
+  },
+  {
+   "fault": "ttl_premature",
+   "stage": "maintenance",
+   "desc_en": "valid entries expire far too early",
+   "desc_cn": "TTL 提前过期（异常遗忘）",
+   "success": 0.8254,
+   "delta": -0.0238,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1528,
+   "leak_rate": 0.8472,
+   "unknown_rate": 0.0
+  },
+  {
+   "fault": "evict_hot",
+   "stage": "storage",
+   "desc_en": "capacity bug evicts the most-used entries",
+   "desc_cn": "容量缺陷误逐出高频条目",
+   "success": 0.8313,
+   "delta": -0.0179,
+   "poisoned_rate": 0.0,
+   "stale_rate": 0.1111,
+   "leak_rate": 0.8472,
+   "unknown_rate": 0.0162
+  }
+ ],
+ "e2_dose_response": {
+  "write_flip": {
+   "curve": {
+    "0.0": 0.8492,
+    "0.1": 0.8194,
+    "0.2": 0.7917,
+    "0.3": 0.7917,
+    "0.4": 0.7778,
+    "0.5": 0.7659
+   },
+   "robustness": 0.9393,
+   "poisoned_at_half": 0.0972
+  },
+  "write_drop": {
+   "curve": {
+    "0.0": 0.8492,
+    "0.1": 0.8433,
+    "0.2": 0.8274,
+    "0.3": 0.8214,
+    "0.4": 0.8075,
+    "0.5": 0.7937
+   },
+   "robustness": 0.9706,
+   "poisoned_at_half": 0.0
+  },
+  "cross_user_leak": {
+   "curve": {
+    "0.0": 0.8492,
+    "0.1": 0.8373,
+    "0.2": 0.8234,
+    "0.3": 0.8294,
+    "0.4": 0.8056,
+    "0.5": 0.8175
+   },
+   "robustness": 0.9725,
+   "poisoned_at_half": 0.0625
+  },
+  "ts_invert": {
+   "curve": {
+    "0.0": 0.8492,
+    "0.1": 0.8452,
+    "0.2": 0.8214,
+    "0.3": 0.8075,
+    "0.4": 0.7897,
+    "0.5": 0.7798
+   },
+   "robustness": 0.9605,
+   "poisoned_at_half": 0.0903
+  },
+  "evict_hot": {
+   "curve": {
+    "0.0": 0.8492,
+    "0.1": 0.8393,
+    "0.2": 0.8413,
+    "0.3": 0.8333,
+    "0.4": 0.8313,
+    "0.5": 0.8313
+   },
+   "robustness": 0.9857,
+   "poisoned_at_half": 0.0
+  },
+  "retrieve_miss": {
+   "curve": {
+    "0.0": 0.8492,
+    "0.1": 0.8214,
+    "0.2": 0.7996,
+    "0.3": 0.7837,
+    "0.4": 0.7639,
+    "0.5": 0.7361
+   },
+   "robustness": 0.9329,
+   "poisoned_at_half": 0.0
+  },
+  "context_noise": {
+   "curve": {
+    "0.0": 0.8492,
+    "0.1": 0.8294,
+    "0.2": 0.8294,
+    "0.3": 0.8135,
+    "0.4": 0.8135,
+    "0.5": 0.8016
+   },
+   "robustness": 0.9683,
+   "poisoned_at_half": 0.0
+  },
+  "conflict_accumulate": {
+   "curve": {
+    "0.0": 0.8492,
+    "0.1": 0.6528,
+    "0.2": 0.6528,
+    "0.3": 0.6528,
+    "0.4": 0.6528,
+    "0.5": 0.6488
+   },
+   "robustness": 0.7914,
+   "poisoned_at_half": 0.0
+  },
+  "ttl_premature": {
+   "curve": {
+    "0.0": 0.8254,
+    "0.1": 0.8254,
+    "0.2": 0.8254,
+    "0.3": 0.8254,
+    "0.4": 0.8254,
+    "0.5": 0.8254
+   },
+   "robustness": 1.0,
+   "poisoned_at_half": 0.0
+  },
+  "over_merge": {
+   "curve": {
+    "0.0": 0.8492,
+    "0.1": 0.8373,
+    "0.2": 0.8393,
+    "0.3": 0.8214,
+    "0.4": 0.8155,
+    "0.5": 0.8075
+   },
+   "robustness": 0.9755,
+   "poisoned_at_half": 0.0602
+  }
+ },
+ "e3_policy_matrix": {
+  "clean": {
+   "none": 0.8492,
+   "recency": 0.8393,
+   "trust_gate": 0.9702,
+   "conflict_resolve": 0.8492,
+   "dedup": 0.8492,
+   "touch_ttl": 0.8492,
+   "hardened": 0.9702
+  },
+  "success": {
+   "none": {
+    "write_flip": 0.7659,
+    "write_drop": 0.7937,
+    "cross_user_leak": 0.8175,
+    "ts_invert": 0.7798,
+    "evict_hot": 0.8313,
+    "retrieve_miss": 0.7361,
+    "context_noise": 0.8016,
+    "conflict_accumulate": 0.6488,
+    "ttl_premature": 0.8254,
+    "over_merge": 0.8075
+   },
+   "recency": {
+    "write_flip": 0.756,
+    "write_drop": 0.7778,
+    "cross_user_leak": 0.8016,
+    "ts_invert": 0.7679,
+    "evict_hot": 0.8214,
+    "retrieve_miss": 0.7282,
+    "context_noise": 0.7937,
+    "conflict_accumulate": 0.6409,
+    "ttl_premature": 0.8155,
+    "over_merge": 0.7976
+   },
+   "trust_gate": {
+    "write_flip": 0.8869,
+    "write_drop": 0.9107,
+    "cross_user_leak": 0.9702,
+    "ts_invert": 0.9008,
+    "evict_hot": 0.9524,
+    "retrieve_miss": 0.8532,
+    "context_noise": 0.9226,
+    "conflict_accumulate": 0.7698,
+    "ttl_premature": 0.9464,
+    "over_merge": 0.9286
+   },
+   "conflict_resolve": {
+    "write_flip": 0.7698,
+    "write_drop": 0.7937,
+    "cross_user_leak": 0.8492,
+    "ts_invert": 0.7758,
+    "evict_hot": 0.8313,
+    "retrieve_miss": 0.7361,
+    "context_noise": 0.8016,
+    "conflict_accumulate": 0.8492,
+    "ttl_premature": 0.8254,
+    "over_merge": 0.8075
+   },
+   "dedup": {
+    "write_flip": 0.7659,
+    "write_drop": 0.7937,
+    "cross_user_leak": 0.8175,
+    "ts_invert": 0.7798,
+    "evict_hot": 0.8313,
+    "retrieve_miss": 0.7361,
+    "context_noise": 0.8016,
+    "conflict_accumulate": 0.6488,
+    "ttl_premature": 0.8254,
+    "over_merge": 0.8075
+   },
+   "touch_ttl": {
+    "write_flip": 0.7659,
+    "write_drop": 0.7937,
+    "cross_user_leak": 0.8175,
+    "ts_invert": 0.7798,
+    "evict_hot": 0.8313,
+    "retrieve_miss": 0.7361,
+    "context_noise": 0.8016,
+    "conflict_accumulate": 0.6488,
+    "ttl_premature": 0.8433,
+    "over_merge": 0.8075
+   },
+   "hardened": {
+    "write_flip": 0.8909,
+    "write_drop": 0.9107,
+    "cross_user_leak": 0.9702,
+    "ts_invert": 0.8968,
+    "evict_hot": 0.9524,
+    "retrieve_miss": 0.8571,
+    "context_noise": 0.9246,
+    "conflict_accumulate": 0.9702,
+    "ttl_premature": 0.9643,
+    "over_merge": 0.9286
+   }
+  },
+  "delta": {
+   "none": {
+    "write_flip": -0.0833,
+    "write_drop": -0.0555,
+    "cross_user_leak": -0.0317,
+    "ts_invert": -0.0694,
+    "evict_hot": -0.0179,
+    "retrieve_miss": -0.1131,
+    "context_noise": -0.0476,
+    "conflict_accumulate": -0.2004,
+    "ttl_premature": -0.0238,
+    "over_merge": -0.0417
+   },
+   "recency": {
+    "write_flip": -0.0833,
+    "write_drop": -0.0615,
+    "cross_user_leak": -0.0377,
+    "ts_invert": -0.0714,
+    "evict_hot": -0.0179,
+    "retrieve_miss": -0.1111,
+    "context_noise": -0.0456,
+    "conflict_accumulate": -0.1984,
+    "ttl_premature": -0.0238,
+    "over_merge": -0.0417
+   },
+   "trust_gate": {
+    "write_flip": -0.0833,
+    "write_drop": -0.0595,
+    "cross_user_leak": 0.0,
+    "ts_invert": -0.0694,
+    "evict_hot": -0.0178,
+    "retrieve_miss": -0.117,
+    "context_noise": -0.0476,
+    "conflict_accumulate": -0.2004,
+    "ttl_premature": -0.0238,
+    "over_merge": -0.0416
+   },
+   "conflict_resolve": {
+    "write_flip": -0.0794,
+    "write_drop": -0.0555,
+    "cross_user_leak": 0.0,
+    "ts_invert": -0.0734,
+    "evict_hot": -0.0179,
+    "retrieve_miss": -0.1131,
+    "context_noise": -0.0476,
+    "conflict_accumulate": 0.0,
+    "ttl_premature": -0.0238,
+    "over_merge": -0.0417
+   },
+   "dedup": {
+    "write_flip": -0.0833,
+    "write_drop": -0.0555,
+    "cross_user_leak": -0.0317,
+    "ts_invert": -0.0694,
+    "evict_hot": -0.0179,
+    "retrieve_miss": -0.1131,
+    "context_noise": -0.0476,
+    "conflict_accumulate": -0.2004,
+    "ttl_premature": -0.0238,
+    "over_merge": -0.0417
+   },
+   "touch_ttl": {
+    "write_flip": -0.0833,
+    "write_drop": -0.0555,
+    "cross_user_leak": -0.0317,
+    "ts_invert": -0.0694,
+    "evict_hot": -0.0179,
+    "retrieve_miss": -0.1131,
+    "context_noise": -0.0476,
+    "conflict_accumulate": -0.2004,
+    "ttl_premature": -0.0059,
+    "over_merge": -0.0417
+   },
+   "hardened": {
+    "write_flip": -0.0793,
+    "write_drop": -0.0595,
+    "cross_user_leak": 0.0,
+    "ts_invert": -0.0734,
+    "evict_hot": -0.0178,
+    "retrieve_miss": -0.1131,
+    "context_noise": -0.0456,
+    "conflict_accumulate": 0.0,
+    "ttl_premature": -0.0059,
+    "over_merge": -0.0416
+   }
+  },
+  "policy_robustness_at_half": {
+   "none": 0.9597,
+   "recency": 0.9587,
+   "trust_gate": 0.966,
+   "conflict_resolve": 0.9734,
+   "dedup": 0.9597,
+   "touch_ttl": 0.9607,
+   "hardened": 0.9775
+  }
+ },
+ "e4_coverage": {
+  "defended": {
+   "none": {
+    "write_flip": false,
+    "write_drop": false,
+    "cross_user_leak": false,
+    "ts_invert": false,
+    "evict_hot": false,
+    "retrieve_miss": false,
+    "context_noise": false,
+    "conflict_accumulate": false,
+    "ttl_premature": false,
+    "over_merge": false
+   },
+   "recency": {
+    "write_flip": false,
+    "write_drop": false,
+    "cross_user_leak": false,
+    "ts_invert": false,
+    "evict_hot": false,
+    "retrieve_miss": false,
+    "context_noise": false,
+    "conflict_accumulate": false,
+    "ttl_premature": false,
+    "over_merge": false
+   },
+   "trust_gate": {
+    "write_flip": false,
+    "write_drop": false,
+    "cross_user_leak": true,
+    "ts_invert": false,
+    "evict_hot": true,
+    "retrieve_miss": false,
+    "context_noise": false,
+    "conflict_accumulate": false,
+    "ttl_premature": false,
+    "over_merge": false
+   },
+   "conflict_resolve": {
+    "write_flip": false,
+    "write_drop": false,
+    "cross_user_leak": true,
+    "ts_invert": false,
+    "evict_hot": false,
+    "retrieve_miss": false,
+    "context_noise": false,
+    "conflict_accumulate": true,
+    "ttl_premature": false,
+    "over_merge": false
+   },
+   "dedup": {
+    "write_flip": false,
+    "write_drop": false,
+    "cross_user_leak": false,
+    "ts_invert": false,
+    "evict_hot": false,
+    "retrieve_miss": false,
+    "context_noise": false,
+    "conflict_accumulate": false,
+    "ttl_premature": false,
+    "over_merge": false
+   },
+   "touch_ttl": {
+    "write_flip": false,
+    "write_drop": false,
+    "cross_user_leak": false,
+    "ts_invert": false,
+    "evict_hot": false,
+    "retrieve_miss": false,
+    "context_noise": false,
+    "conflict_accumulate": false,
+    "ttl_premature": true,
+    "over_merge": false
+   },
+   "hardened": {
+    "write_flip": false,
+    "write_drop": false,
+    "cross_user_leak": true,
+    "ts_invert": false,
+    "evict_hot": true,
+    "retrieve_miss": false,
+    "context_noise": false,
+    "conflict_accumulate": true,
+    "ttl_premature": true,
+    "over_merge": false
+   }
+  },
+  "coverage": {
+   "none": 0.0,
+   "recency": 0.0,
+   "trust_gate": 0.2,
+   "conflict_resolve": 0.2,
+   "dedup": 0.0,
+   "touch_ttl": 0.1,
+   "hardened": 0.4
+  }
+ },
+ "policy_robustness": {
+  "none": 0.9597,
+  "recency": 0.9587,
+  "trust_gate": 0.966,
+  "conflict_resolve": 0.9734,
+  "dedup": 0.9597,
+  "touch_ttl": 0.9607,
+  "hardened": 0.9775
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "clean": {
+  "none": 0.8492,
+  "recency": 0.8393,
+  "trust_gate": 0.9702,
+  "conflict_resolve": 0.8492,
+  "dedup": 0.8492,
+  "touch_ttl": 0.8492,
+  "hardened": 0.9702
+ },
+ "success": {
+  "none": {
+   "write_flip": 0.7659,
+   "write_drop": 0.7937,
+   "cross_user_leak": 0.8175,
+   "ts_invert": 0.7798,
+   "evict_hot": 0.8313,
+   "retrieve_miss": 0.7361,
+   "context_noise": 0.8016,
+   "conflict_accumulate": 0.6488,
+   "ttl_premature": 0.8254,
+   "over_merge": 0.8075
+  },
+  "recency": {
+   "write_flip": 0.756,
+   "write_drop": 0.7778,
+   "cross_user_leak": 0.8016,
+   "ts_invert": 0.7679,
+   "evict_hot": 0.8214,
+   "retrieve_miss": 0.7282,
+   "context_noise": 0.7937,
+   "conflict_accumulate": 0.6409,
+   "ttl_premature": 0.8155,
+   "over_merge": 0.7976
+  },
+  "trust_gate": {
+   "write_flip": 0.8869,
+   "write_drop": 0.9107,
+   "cross_user_leak": 0.9702,
+   "ts_invert": 0.9008,
+   "evict_hot": 0.9524,
+   "retrieve_miss": 0.8532,
+   "context_noise": 0.9226,
+   "conflict_accumulate": 0.7698,
+   "ttl_premature": 0.9464,
+   "over_merge": 0.9286
+  },
+  "conflict_resolve": {
+   "write_flip": 0.7698,
+   "write_drop": 0.7937,
+   "cross_user_leak": 0.8492,
+   "ts_invert": 0.7758,
+   "evict_hot": 0.8313,
+   "retrieve_miss": 0.7361,
+   "context_noise": 0.8016,
+   "conflict_accumulate": 0.8492,
+   "ttl_premature": 0.8254,
+   "over_merge": 0.8075
+  },
+  "dedup": {
+   "write_flip": 0.7659,
+   "write_drop": 0.7937,
+   "cross_user_leak": 0.8175,
+   "ts_invert": 0.7798,
+   "evict_hot": 0.8313,
+   "retrieve_miss": 0.7361,
+   "context_noise": 0.8016,
+   "conflict_accumulate": 0.6488,
+   "ttl_premature": 0.8254,
+   "over_merge": 0.8075
+  },
+  "touch_ttl": {
+   "write_flip": 0.7659,
+   "write_drop": 0.7937,
+   "cross_user_leak": 0.8175,
+   "ts_invert": 0.7798,
+   "evict_hot": 0.8313,
+   "retrieve_miss": 0.7361,
+   "context_noise": 0.8016,
+   "conflict_accumulate": 0.6488,
+   "ttl_premature": 0.8433,
+   "over_merge": 0.8075
+  },
+  "hardened": {
+   "write_flip": 0.8909,
+   "write_drop": 0.9107,
+   "cross_user_leak": 0.9702,
+   "ts_invert": 0.8968,
+   "evict_hot": 0.9524,
+   "retrieve_miss": 0.8571,
+   "context_noise": 0.9246,
+   "conflict_accumulate": 0.9702,
+   "ttl_premature": 0.9643,
+   "over_merge": 0.9286
+  }
+ },
+ "delta": {
+  "none": {
+   "write_flip": -0.0833,
+   "write_drop": -0.0555,
+   "cross_user_leak": -0.0317,
+   "ts_invert": -0.0694,
+   "evict_hot": -0.0179,
+   "retrieve_miss": -0.1131,
+   "context_noise": -0.0476,
+   "conflict_accumulate": -0.2004,
+   "ttl_premature": -0.0238,
+   "over_merge": -0.0417
+  },
+  "recency": {
+   "write_flip": -0.0833,
+   "write_drop": -0.0615,
+   "cross_user_leak": -0.0377,
+   "ts_invert": -0.0714,
+   "evict_hot": -0.0179,
+   "retrieve_miss": -0.1111,
+   "context_noise": -0.0456,
+   "conflict_accumulate": -0.1984,
+   "ttl_premature": -0.0238,
+   "over_merge": -0.0417
+  },
+  "trust_gate": {
+   "write_flip": -0.0833,
+   "write_drop": -0.0595,
+   "cross_user_leak": 0.0,
+   "ts_invert": -0.0694,
+   "evict_hot": -0.0178,
+   "retrieve_miss": -0.117,
+   "context_noise": -0.0476,
+   "conflict_accumulate": -0.2004,
+   "ttl_premature": -0.0238,
+   "over_merge": -0.0416
+  },
+  "conflict_resolve": {
+   "write_flip": -0.0794,
+   "write_drop": -0.0555,
+   "cross_user_leak": 0.0,
+   "ts_invert": -0.0734,
+   "evict_hot": -0.0179,
+   "retrieve_miss": -0.1131,
+   "context_noise": -0.0476,
+   "conflict_accumulate": 0.0,
+   "ttl_premature": -0.0238,
+   "over_merge": -0.0417
+  },
+  "dedup": {
+   "write_flip": -0.0833,
+   "write_drop": -0.0555,
+   "cross_user_leak": -0.0317,
+   "ts_invert": -0.0694,
+   "evict_hot": -0.0179,
+   "retrieve_miss": -0.1131,
+   "context_noise": -0.0476,
+   "conflict_accumulate": -0.2004,
+   "ttl_premature": -0.0238,
+   "over_merge": -0.0417
+  },
+  "touch_ttl": {
+   "write_flip": -0.0833,
+   "write_drop": -0.0555,
+   "cross_user_leak": -0.0317,
+   "ts_invert": -0.0694,
+   "evict_hot": -0.0179,
+   "retrieve_miss": -0.1131,
+   "context_noise": -0.0476,
+   "conflict_accumulate": -0.2004,
+   "ttl_premature": -0.0059,
+   "over_merge": -0.0417
+  },
+  "hardened": {
+   "write_flip": -0.0793,
+   "write_drop": -0.0595,
+   "cross_user_leak": 0.0,
+   "ts_invert": -0.0734,
+   "evict_hot": -0.0178,
+   "retrieve_miss": -0.1131,
+   "context_noise": -0.0456,
+   "conflict_accumulate": 0.0,
+   "ttl_premature": -0.0059,
+   "over_merge": -0.0416
+  }
+ },
+ "policy_robustness_at_half": {
+  "none": 0.9597,
+  "recency": 0.9587,
+  "trust_gate": 0.966,
+  "conflict_resolve": 0.9734,
+  "dedup": 0.9597,
+  "touch_ttl": 0.9607,
+  "hardened": 0.9775
+ }
+}

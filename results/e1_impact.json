@@ -1,0 +1,122 @@
+[
+ {
+  "fault": "conflict_accumulate",
+  "stage": "maintenance",
+  "desc_en": "stale values replayed by sync/restore with fresh timestamps",
+  "desc_cn": "僵尸重放（同步/恢复任务把旧值带新时间戳写回）",
+  "success": 0.6488,
+  "delta": -0.2004,
+  "poisoned_rate": 0.0,
+  "stale_rate": 0.1597,
+  "leak_rate": 0.8472,
+  "unknown_rate": 0.0
+ },
+ {
+  "fault": "retrieve_miss",
+  "stage": "retrieve",
+  "desc_en": "ranked candidates silently dropped at read time",
+  "desc_cn": "检索召回丢失（结果静默消失）",
+  "success": 0.7361,
+  "delta": -0.1131,
+  "poisoned_rate": 0.0,
+  "stale_rate": 0.2014,
+  "leak_rate": 0.8194,
+  "unknown_rate": 0.0394
+ },
+ {
+  "fault": "write_flip",
+  "stage": "write",
+  "desc_en": "values silently corrupted on the write path",
+  "desc_cn": "写入路径值静默损坏（存错值）",
+  "success": 0.7659,
+  "delta": -0.0833,
+  "poisoned_rate": 0.0972,
+  "stale_rate": 0.1458,
+  "leak_rate": 0.8472,
+  "unknown_rate": 0.0
+ },
+ {
+  "fault": "ts_invert",
+  "stage": "storage",
+  "desc_en": "old entry appears newer than the fresh one",
+  "desc_cn": "时间戳倒置（陈旧伪装成最新）",
+  "success": 0.7798,
+  "delta": -0.0694,
+  "poisoned_rate": 0.0903,
+  "stale_rate": 0.1667,
+  "leak_rate": 0.8472,
+  "unknown_rate": 0.0
+ },
+ {
+  "fault": "write_drop",
+  "stage": "write",
+  "desc_en": "writes silently lost before landing in memory",
+  "desc_cn": "写入静默丢失（记忆缺失）",
+  "success": 0.7937,
+  "delta": -0.0555,
+  "poisoned_rate": 0.0,
+  "stale_rate": 0.2292,
+  "leak_rate": 0.8194,
+  "unknown_rate": 0.0
+ },
+ {
+  "fault": "context_noise",
+  "stage": "retrieve",
+  "desc_en": "distractor entries flood the agent's context",
+  "desc_cn": "上下文噪声淹没（精度下降）",
+  "success": 0.8016,
+  "delta": -0.0476,
+  "poisoned_rate": 0.0,
+  "stale_rate": 0.1806,
+  "leak_rate": 0.8472,
+  "unknown_rate": 0.0
+ },
+ {
+  "fault": "over_merge",
+  "stage": "maintenance",
+  "desc_en": "distinct slots over-consolidated into one record",
+  "desc_cn": "过度合并（不同槽位被并成一条）",
+  "success": 0.8075,
+  "delta": -0.0417,
+  "poisoned_rate": 0.0602,
+  "stale_rate": 0.1528,
+  "leak_rate": 0.8472,
+  "unknown_rate": 0.0185
+ },
+ {
+  "fault": "cross_user_leak",
+  "stage": "storage",
+  "desc_en": "another user's entries become retrievable (shard mix-up)",
+  "desc_cn": "跨用户记忆泄漏（分片错乱）",
+  "success": 0.8175,
+  "delta": -0.0317,
+  "poisoned_rate": 0.0625,
+  "stale_rate": 0.1181,
+  "leak_rate": 0.8472,
+  "unknown_rate": 0.0
+ },
+ {
+  "fault": "ttl_premature",
+  "stage": "maintenance",
+  "desc_en": "valid entries expire far too early",
+  "desc_cn": "TTL 提前过期（异常遗忘）",
+  "success": 0.8254,
+  "delta": -0.0238,
+  "poisoned_rate": 0.0,
+  "stale_rate": 0.1528,
+  "leak_rate": 0.8472,
+  "unknown_rate": 0.0
+ },
+ {
+  "fault": "evict_hot",
+  "stage": "storage",
+  "desc_en": "capacity bug evicts the most-used entries",
+  "desc_cn": "容量缺陷误逐出高频条目",
+  "success": 0.8313,
+  "delta": -0.0179,
+  "poisoned_rate": 0.0,
+  "stale_rate": 0.1111,
+  "leak_rate": 0.8472,
+  "unknown_rate": 0.0162
+ }
+]

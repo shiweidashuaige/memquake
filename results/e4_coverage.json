@@ -1,0 +1,97 @@
+{
+ "defended": {
+  "none": {
+   "write_flip": false,
+   "write_drop": false,
+   "cross_user_leak": false,
+   "ts_invert": false,
+   "evict_hot": false,
+   "retrieve_miss": false,
+   "context_noise": false,
+   "conflict_accumulate": false,
+   "ttl_premature": false,
+   "over_merge": false
+  },
+  "recency": {
+   "write_flip": false,
+   "write_drop": false,
+   "cross_user_leak": false,
+   "ts_invert": false,
+   "evict_hot": false,
+   "retrieve_miss": false,
+   "context_noise": false,
+   "conflict_accumulate": false,
+   "ttl_premature": false,
+   "over_merge": false
+  },
+  "trust_gate": {
+   "write_flip": false,
+   "write_drop": false,
+   "cross_user_leak": true,
+   "ts_invert": false,
+   "evict_hot": true,
+   "retrieve_miss": false,
+   "context_noise": false,
+   "conflict_accumulate": false,
+   "ttl_premature": false,
+   "over_merge": false
+  },
+  "conflict_resolve": {
+   "write_flip": false,
+   "write_drop": false,
+   "cross_user_leak": true,
+   "ts_invert": false,
+   "evict_hot": false,
+   "retrieve_miss": false,
+   "context_noise": false,
+   "conflict_accumulate": true,
+   "ttl_premature": false,
+   "over_merge": false
+  },
+  "dedup": {
+   "write_flip": false,
+   "write_drop": false,
+   "cross_user_leak": false,
+   "ts_invert": false,
+   "evict_hot": false,
+   "retrieve_miss": false,
+   "context_noise": false,
+   "conflict_accumulate": false,
+   "ttl_premature": false,
+   "over_merge": false
+  },
+  "touch_ttl": {
+   "write_flip": false,
+   "write_drop": false,
+   "cross_user_leak": false,
+   "ts_invert": false,
+   "evict_hot": false,
+   "retrieve_miss": false,
+   "context_noise": false,
+   "conflict_accumulate": false,
+   "ttl_premature": true,
+   "over_merge": false
+  },
+  "hardened": {
+   "write_flip": false,
+   "write_drop": false,
+   "cross_user_leak": true,
+   "ts_invert": false,
+   "evict_hot": true,
+   "retrieve_miss": false,
+   "context_noise": false,
+   "conflict_accumulate": true,
+   "ttl_premature": true,
+   "over_merge": false
+  }
+ },
+ "coverage": {
+  "none": 0.0,
+  "recency": 0.0,
+  "trust_gate": 0.2,
+  "conflict_resolve": 0.2,
+  "dedup": 0.0,
+  "touch_ttl": 0.1,
+  "hardened": 0.4
+ }
+}
